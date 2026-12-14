@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08070d">
+  <meta name="description" content="John Hope's resume.">
+  <title>Resume | The JDII Website</title>
+  <link rel="icon" href="assets/images/profile.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body data-page="resume">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="rainbow-frame" aria-hidden="true"></div>
+  <div id="bubble-layer" class="bubble-layer" aria-hidden="true"></div>
+  <canvas id="fx-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="assets/images/profile.svg" alt="">
+      <span>The JDII Website</span>
+    </a>
+    <div class="header-controls">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html" data-nav="introductions">Introductions</a>
+        <a href="artworks.html" data-nav="artworks">Artworks</a>
+        <a href="projects.html" data-nav="projects">Projects</a>
+        <a href="accounts.html" data-nav="accounts">Accounts</a>
+        <a href="accomplishments.html" data-nav="accomplishments">Accomplishments</a>
+        <a href="resume.html" data-nav="resume">Resume</a>
+      </nav>
+      <button class="effects-toggle" type="button" aria-pressed="true">Effects: On</button>
+    </div>
+  </header>
+
+  <div class="page-shell">
+    <main id="main-content">
+      <div class="button-row no-print" style="margin-bottom: 1rem;">
+        <button id="print-resume" class="button primary" type="button">Print / Save as PDF</button>
+      </div>
+
+      <article class="resume rainbow-panel">
+        <header class="resume-header">
+          <p class="eyebrow">Resume</p>
+          <h1>John Hope</h1>
+          <p>
+            <a href="mailto:johnnydabb2@gmail.com">johnnydabb2@gmail.com</a>
+            · Phone available upon request
+          </p>
+        </header>
+
+        <section class="resume-section" aria-labelledby="overview-heading">
+          <h2 id="overview-heading">Overview</h2>
+          <p>
+            Highly creative and analytical thinker who thrives in problem-solving
+            and optimization-based workplaces.
+          </p>
+        </section>
+
+        <section class="resume-section" aria-labelledby="skills-heading">
+          <h2 id="skills-heading">Skills</h2>
+          <ul class="skills">
+            <li class="tag">Motivated</li>
+            <li class="tag">Creative</li>
+            <li class="tag">Self-reflection</li>
+            <li class="tag">Honesty</li>
+            <li class="tag">Critical thinking</li>
+            <li class="tag">Analysis</li>
+          </ul>
+        </section>
+
+        <section class="resume-section" aria-labelledby="experience-heading">
+          <h2 id="experience-heading">Experience</h2>
+
+          <div class="resume-entry">
+            <div class="resume-date">Dec 2020 – Present</div>
+            <div>
+              <h3>YouTube · Content Creator</h3>
+              <p>Accumulated over 650k views on my personal channel and worked with several other creators.</p>
+            </div>
+          </div>
+
+          <div class="resume-entry">
+            <div class="resume-date">Apr 2025</div>
+            <div>
+              <h3>City of Goodyear, Arizona · Freelance Video Editor</h3>
+              <p>Contacted directly by an employee to create a short video for their benefits department.</p>
+            </div>
+          </div>
+
+          <div class="resume-entry">
+            <div class="resume-date">Mar – Apr 2025</div>
+            <div>
+              <h3>Total Apex Media · Gaming Journalist</h3>
+              <p>Responsible for writing articles about various topics in the gaming industry.</p>
+            </div>
+          </div>
+
+          <div class="resume-entry">
+            <div class="resume-date">Sep 2024</div>
+            <div>
+              <h3>Riverview Elementary School · Volunteer</h3>
+              <p>Responsible for helping students read, write, and pronounce basic words and sounds.</p>
+            </div>
+          </div>
+
+          <div class="resume-entry">
+            <div class="resume-date">Oct 2023</div>
+            <div>
+              <h3>Southwest Valley Family YMCA · Camera Operator</h3>
+              <p>Responsible for recording and manipulating the camera for a live water sports game.</p>
+            </div>
+          </div>
+
+          <div class="resume-entry">
+            <div class="resume-date">May 2021 – Mar 2022</div>
+            <div>
+              <h3>Dairy Queen · Sales Associate</h3>
+              <p>Responsible for helping the team by blending ice cream drinks and doing cleanup after closing.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="resume-section" aria-labelledby="education-heading">
+          <h2 id="education-heading">Education</h2>
+
+          <div class="resume-entry">
+            <div class="resume-date">May 2026 – Present</div>
+            <div>
+              <h3>Glendale Community College</h3>
+              <p>Currently enrolled to get a degree in animation.</p>
+            </div>
+          </div>
+
+          <div class="resume-entry">
+            <div class="resume-date">Aug 2023 – Sep 2024</div>
+            <div>
+              <h3>University of Advancing Technology</h3>
+              <p>Left after realizing the environment wasn't what I expected it to be.</p>
+            </div>
+          </div>
+
+          <div class="resume-entry">
+            <div class="resume-date">Aug 2019 – May 2023</div>
+            <div>
+              <h3>Willow Canyon High School</h3>
+              <p>Classes included Film, TV Broadcasting, Graphic Design, and Python Programming.</p>
+            </div>
+          </div>
+        </section>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>© <span id="year"></span> JDII / JohnnyDabb2</span>
+      <a href="accomplishments.html">View timeline</a>
+    </footer>
+  </div>
+</body>
+</html>

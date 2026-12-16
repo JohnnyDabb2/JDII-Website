@@ -818,37 +818,102 @@ select {
   }
 }
 
-@media print {
-  .site-header,
-  .site-footer,
-  .rainbow-frame,
-  .bubble-layer,
-  #fx-canvas,
-  .no-print {
-    display: none !important;
-  }
+/* Performance pass */
 
-  body {
-    color: #111;
-    background: white;
-    animation: none;
-  }
+body {
+  animation: none;
+}
 
-  .page-shell {
-    width: 100%;
-    padding: 0;
-  }
+.site-header {
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  animation: none;
+}
 
-  .resume {
-    color: #111;
-    background: white;
-    border: 0;
-    box-shadow: none;
-    animation: none;
-  }
+/* Static card borders avoid repainting every card forever. */
+.rainbow-panel {
+  animation: none;
+}
 
-  .resume a,
-  .resume-date {
-    color: #111;
-  }
+.page-hero.rainbow-panel {
+  animation: border-flow 18s ease infinite;
+}
+
+/* Avoid animating a filter across the entire viewport. */
+.rainbow-frame {
+  animation: none;
+}
+
+.portrait-wrap {
+  animation: float 6s ease-in-out infinite;
+}
+
+.account-icon {
+  animation: none;
+}
+
+img.account-icon {
+  display: block;
+  object-fit: cover;
+}
+
+/* Skip rendering off-screen cards where supported. */
+.directory-card,
+.account-card,
+.timeline-item {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 320px;
+}
+
+.bubble-layer {
+  contain: strict;
+}
+
+.bubble {
+  box-shadow: inset 0 0 10px #ffffff18;
+}
+
+/* The cursor is a tiny DOM element; the canvas is only for particles. */
+#cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10001;
+  display: none;
+  width: 30px;
+  height: 30px;
+  margin: -15px 0 0 -15px;
+  pointer-events: none;
+  opacity: 0;
+  border: 2px solid #7df3ff;
+  border-radius: 50%;
+  transition: opacity 120ms ease, border-color 120ms ease;
+  will-change: transform;
+  animation: hue-cycle 4s linear infinite;
+}
+
+#cursor::after {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 4px;
+  height: 4px;
+  background: white;
+  border-radius: 50%;
+  content: "";
+  transform: translate(-50%, -50%);
+}
+
+body.custom-cursor #cursor {
+  display: block;
+}
+
+body.cursor-hover #cursor {
+  border-color: #ff8bd8;
+}
+
+body.effects-off *,
+body.effects-off *::before,
+body.effects-off *::after {
+  animation-play-state: paused !important;
 }

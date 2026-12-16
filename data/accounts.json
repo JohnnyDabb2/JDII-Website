@@ -1,38 +1,47 @@
 [
   {
     "platform": "Twitter",
-    "link": "https://x.com/johnnydabb2"
+    "link": "https://x.com/johnnydabb2",
+    "icon": "data/images/icons/twitter.jpg"
   },
   {
     "platform": "YouTube",
-    "link": "https://www.youtube.com/@johnnydabb2"
+    "link": "https://www.youtube.com/@johnnydabb2",
+    "icon": "data/images/icons/youtube.jpg"
   },
   {
     "platform": "Steam",
-    "link": "https://steamcommunity.com/id/JohnnyDabb2"
+    "link": "https://steamcommunity.com/id/JohnnyDabb2",
+    "icon": "data/images/icons/steam.jpg"
   },
   {
     "platform": "RetroAchievements",
-    "link": "https://retroachievements.org/user/jdii"
+    "link": "https://retroachievements.org/user/jdii",
+    "icon": "data/images/icons/retroachievements.jpg"
   },
   {
     "platform": "CurseForge",
-    "link": "https://legacy.curseforge.com/members/johnnydabb2/projects"
+    "link": "https://legacy.curseforge.com/members/johnnydabb2/projects",
+    "icon": "data/images/icons/curseforge.jpg"
   },
   {
     "platform": "Backloggd",
-    "link": "https://backloggd.com/u/JohnnyDabb2"
+    "link": "https://backloggd.com/u/JohnnyDabb2",
+    "icon": "data/images/icons/backloggd.jpg"
   },
   {
     "platform": "Letterboxd",
-    "link": "https://letterboxd.com/jdii/"
+    "link": "https://letterboxd.com/jdii/",
+    "icon": "data/images/icons/letterboxd.jpg"
   },
   {
     "platform": "Goodreads",
-    "link": "https://www.goodreads.com/user/show/132377891-jdii"
+    "link": "https://www.goodreads.com/user/show/132377891-jdii",
+    "icon": "data/images/icons/goodreads.jpg"
   },
   {
     "platform": "Album of the Year",
-    "link": "https://www.albumoftheyear.org/user/jdii/"
+    "link": "https://www.albumoftheyear.org/user/jdii/",
+    "icon": "data/images/icons/album-of-the-year.jpg"
   }
 ]
